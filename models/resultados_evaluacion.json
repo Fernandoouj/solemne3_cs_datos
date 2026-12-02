@@ -1,0 +1,533 @@
+{
+  "seed": 11,
+  "dataset_id": 468,
+  "n_full": 12330,
+  "n_sample_80": 9864,
+  "n_clean": 9781,
+  "n_train": 6846,
+  "n_test": 2935,
+  "selected_model": "Random Forest (bal)",
+  "success_criterion": {
+    "metric": "Recall (Revenue = True)",
+    "threshold": 0.7,
+    "obtained": 0.7664,
+    "met": true
+  },
+  "test_comparison": [
+    {
+      "Modelo": "Dummy (Clase mayoritaria)",
+      "Accuracy (Test)": 0.844,
+      "Recall Pos (Test)": 0.0,
+      "Precision Pos (Test)": 0.0,
+      "F1 Pos (Test)": 0.0,
+      "ROC-AUC (Test)": 0.5,
+      "PR-AUC (Test)": 0.156
+    },
+    {
+      "Modelo": "Línea Base: Árbol (depth=3, bal)",
+      "Accuracy (Test)": 0.8501,
+      "Recall Pos (Test)": 0.8275,
+      "Precision Pos (Test)": 0.5122,
+      "F1 Pos (Test)": 0.6327,
+      "ROC-AUC (Test)": 0.8969,
+      "PR-AUC (Test)": 0.6099
+    },
+    {
+      "Modelo": "Regresión Logística (bal)",
+      "Accuracy (Test)": 0.879,
+      "Recall Pos (Test)": 0.8079,
+      "Precision Pos (Test)": 0.5808,
+      "F1 Pos (Test)": 0.6758,
+      "ROC-AUC (Test)": 0.9152,
+      "PR-AUC (Test)": 0.6778
+    },
+    {
+      "Modelo": "Random Forest (bal)",
+      "Accuracy (Test)": 0.8828,
+      "Recall Pos (Test)": 0.7664,
+      "Precision Pos (Test)": 0.5969,
+      "F1 Pos (Test)": 0.6711,
+      "ROC-AUC (Test)": 0.9257,
+      "PR-AUC (Test)": 0.7369
+    },
+    {
+      "Modelo": "HistGradientBoosting (bal)",
+      "Accuracy (Test)": 0.8726,
+      "Recall Pos (Test)": 0.7598,
+      "Precision Pos (Test)": 0.5686,
+      "F1 Pos (Test)": 0.6505,
+      "ROC-AUC (Test)": 0.9186,
+      "PR-AUC (Test)": 0.7262
+    }
+  ],
+  "confusion_matrix": {
+    "vn": 2240,
+    "fp": 237,
+    "fn": 107,
+    "vp": 351
+  },
+  "per_class_metrics": [
+    {
+      "Clase / Resumen": "False (Sin compra)",
+      "Precision": 0.9544,
+      "Recall": 0.9043,
+      "F1-score": 0.9287,
+      "Soporte (n)": 2477
+    },
+    {
+      "Clase / Resumen": "True (Con compra)",
+      "Precision": 0.5969,
+      "Recall": 0.7664,
+      "F1-score": 0.6711,
+      "Soporte (n)": 458
+    },
+    {
+      "Clase / Resumen": "macro avg",
+      "Precision": 0.7757,
+      "Recall": 0.8353,
+      "F1-score": 0.7999,
+      "Soporte (n)": 2935
+    },
+    {
+      "Clase / Resumen": "weighted avg",
+      "Precision": 0.8986,
+      "Recall": 0.8828,
+      "F1-score": 0.8885,
+      "Soporte (n)": 2935
+    }
+  ],
+  "permutation_importance_top10": [
+    {
+      "Variable de entrada": "PageValues",
+      "Caída media en F1": 0.44169,
+      "Desv. Estándar": 0.00979
+    },
+    {
+      "Variable de entrada": "Month",
+      "Caída media en F1": 0.02512,
+      "Desv. Estándar": 0.00614
+    },
+    {
+      "Variable de entrada": "ExitRates",
+      "Caída media en F1": 0.00365,
+      "Desv. Estándar": 0.00647
+    },
+    {
+      "Variable de entrada": "OperatingSystems",
+      "Caída media en F1": 0.00268,
+      "Desv. Estándar": 0.00127
+    },
+    {
+      "Variable de entrada": "ProductRelated",
+      "Caída media en F1": 0.00239,
+      "Desv. Estándar": 0.00677
+    },
+    {
+      "Variable de entrada": "ProductRelated_Duration",
+      "Caída media en F1": 0.00188,
+      "Desv. Estándar": 0.00426
+    },
+    {
+      "Variable de entrada": "Informational_Duration",
+      "Caída media en F1": 0.00179,
+      "Desv. Estándar": 0.0013
+    },
+    {
+      "Variable de entrada": "Administrative",
+      "Caída media en F1": 0.00167,
+      "Desv. Estándar": 0.00444
+    },
+    {
+      "Variable de entrada": "Region",
+      "Caída media en F1": 0.00011,
+      "Desv. Estándar": 0.00208
+    },
+    {
+      "Variable de entrada": "SpecialDay",
+      "Caída media en F1": -0.00013,
+      "Desv. Estándar": 0.00124
+    }
+  ],
+  "gini_importance_top12": [
+    {
+      "feature": "PageValues",
+      "importance": 0.28453
+    },
+    {
+      "feature": "Has_PageValue",
+      "importance": 0.24088
+    },
+    {
+      "feature": "ExitRates",
+      "importance": 0.06417
+    },
+    {
+      "feature": "ProductRelated_Duration",
+      "importance": 0.04107
+    },
+    {
+      "feature": "ProductRelated",
+      "importance": 0.03659
+    },
+    {
+      "feature": "Total_Pages",
+      "importance": 0.03437
+    },
+    {
+      "feature": "Avg_Product_Time",
+      "importance": 0.03383
+    },
+    {
+      "feature": "Month_Nov",
+      "importance": 0.03254
+    },
+    {
+      "feature": "BounceRates",
+      "importance": 0.03249
+    },
+    {
+      "feature": "Product_Page_Ratio",
+      "importance": 0.02483
+    },
+    {
+      "feature": "Administrative_Duration",
+      "importance": 0.02292
+    },
+    {
+      "feature": "Administrative",
+      "importance": 0.01945
+    }
+  ],
+  "numeric_ranges": {
+    "Administrative": {
+      "min": 0.0,
+      "max": 27.0,
+      "median": 1.0
+    },
+    "Administrative_Duration": {
+      "min": 0.0,
+      "max": 3398.75,
+      "median": 10.0
+    },
+    "Informational": {
+      "min": 0.0,
+      "max": 24.0,
+      "median": 0.0
+    },
+    "Informational_Duration": {
+      "min": 0.0,
+      "max": 2549.375,
+      "median": 0.0
+    },
+    "ProductRelated": {
+      "min": 0.0,
+      "max": 705.0,
+      "median": 18.0
+    },
+    "ProductRelated_Duration": {
+      "min": 0.0,
+      "max": 63973.52223,
+      "median": 619.5333333
+    },
+    "BounceRates": {
+      "min": 0.0,
+      "max": 0.2,
+      "median": 0.002878526
+    },
+    "ExitRates": {
+      "min": 0.0,
+      "max": 0.2,
+      "median": 0.025
+    },
+    "PageValues": {
+      "min": 0.0,
+      "max": 361.7637419,
+      "median": 0.0
+    },
+    "SpecialDay": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    }
+  },
+  "valid_categories": {
+    "Month": [
+      "Aug",
+      "Dec",
+      "Feb",
+      "Jul",
+      "June",
+      "Mar",
+      "May",
+      "Nov",
+      "Oct",
+      "Sep"
+    ],
+    "VisitorType": [
+      "New_Visitor",
+      "Other",
+      "Returning_Visitor"
+    ],
+    "OperatingSystems": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "Browser": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "Region": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "TrafficType": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20
+    ]
+  },
+  "calibration_audit": {
+    "brier_balanced": 0.083,
+    "brier_isotonic": 0.0704,
+    "pr_auc_isotonic": 0.7404,
+    "mean_real_rate": 0.156,
+    "mean_score_balanced": 0.2288,
+    "mean_prob_isotonic": 0.1526,
+    "by_bin": [
+      {
+        "Tramo_Score_RF": "0.00-0.20",
+        "Sesiones": 1969,
+        "Score_Balanceado_Medio": 0.0481,
+        "Conversion_Real": 0.0234,
+        "Prob_Calibrada_Media": 0.0206
+      },
+      {
+        "Tramo_Score_RF": "0.20-0.40",
+        "Sesiones": 289,
+        "Score_Balanceado_Medio": 0.2833,
+        "Conversion_Real": 0.1453,
+        "Prob_Calibrada_Media": 0.1234
+      },
+      {
+        "Tramo_Score_RF": "0.40-0.50",
+        "Sesiones": 89,
+        "Score_Balanceado_Medio": 0.4446,
+        "Conversion_Real": 0.2135,
+        "Prob_Calibrada_Media": 0.2258
+      },
+      {
+        "Tramo_Score_RF": "0.50-0.60",
+        "Sesiones": 94,
+        "Score_Balanceado_Medio": 0.5519,
+        "Conversion_Real": 0.3404,
+        "Prob_Calibrada_Media": 0.3061
+      },
+      {
+        "Tramo_Score_RF": "0.60-0.80",
+        "Sesiones": 213,
+        "Score_Balanceado_Medio": 0.7074,
+        "Conversion_Real": 0.4413,
+        "Prob_Calibrada_Media": 0.4886
+      },
+      {
+        "Tramo_Score_RF": "0.80-1.00",
+        "Sesiones": 281,
+        "Score_Balanceado_Medio": 0.8998,
+        "Conversion_Real": 0.8007,
+        "Prob_Calibrada_Media": 0.7785
+      }
+    ]
+  },
+  "subgroup_audit": [
+    {
+      "Dimensión": "PV_Grupo",
+      "Subgrupo": "PageValues > 0",
+      "Sesiones": 641,
+      "Compras_Reales": 367,
+      "FN": 30,
+      "Recall": 0.9183,
+      "Precision": 0.6287,
+      "F1": 0.7464
+    },
+    {
+      "Dimensión": "PV_Grupo",
+      "Subgrupo": "PageValues == 0",
+      "Sesiones": 2294,
+      "Compras_Reales": 91,
+      "FN": 77,
+      "Recall": 0.1538,
+      "Precision": 0.2692,
+      "F1": 0.1958
+    },
+    {
+      "Dimensión": "VisitorType",
+      "Subgrupo": "Returning_Visitor",
+      "Sesiones": 2505,
+      "Compras_Reales": 342,
+      "FN": 83,
+      "Recall": 0.7573,
+      "Precision": 0.5441,
+      "F1": 0.6333
+    },
+    {
+      "Dimensión": "VisitorType",
+      "Subgrupo": "New_Visitor",
+      "Sesiones": 413,
+      "Compras_Reales": 113,
+      "FN": 23,
+      "Recall": 0.7965,
+      "Precision": 0.8182,
+      "F1": 0.8072
+    },
+    {
+      "Dimensión": "VisitorType",
+      "Subgrupo": "Other",
+      "Sesiones": 17,
+      "Compras_Reales": 3,
+      "FN": 1,
+      "Recall": 0.6667,
+      "Precision": 1.0,
+      "F1": 0.8
+    },
+    {
+      "Dimensión": "Month",
+      "Subgrupo": "Nov",
+      "Sesiones": 687,
+      "Compras_Reales": 175,
+      "FN": 47,
+      "Recall": 0.7314,
+      "Precision": 0.5872,
+      "F1": 0.6514
+    },
+    {
+      "Dimensión": "Month",
+      "Subgrupo": "May",
+      "Sesiones": 801,
+      "Compras_Reales": 99,
+      "FN": 10,
+      "Recall": 0.899,
+      "Precision": 0.6181,
+      "F1": 0.7325
+    },
+    {
+      "Dimensión": "Month",
+      "Subgrupo": "Dec",
+      "Sesiones": 441,
+      "Compras_Reales": 54,
+      "FN": 16,
+      "Recall": 0.7037,
+      "Precision": 0.623,
+      "F1": 0.6609
+    },
+    {
+      "Dimensión": "Month",
+      "Subgrupo": "Mar",
+      "Sesiones": 445,
+      "Compras_Reales": 50,
+      "FN": 4,
+      "Recall": 0.92,
+      "Precision": 0.6765,
+      "F1": 0.7797
+    },
+    {
+      "Dimensión": "Month",
+      "Subgrupo": "Oct",
+      "Sesiones": 138,
+      "Compras_Reales": 23,
+      "FN": 5,
+      "Recall": 0.7826,
+      "Precision": 0.5,
+      "F1": 0.6102
+    },
+    {
+      "Dimensión": "Month",
+      "Subgrupo": "Jul",
+      "Sesiones": 115,
+      "Compras_Reales": 20,
+      "FN": 11,
+      "Recall": 0.45,
+      "Precision": 0.5294,
+      "F1": 0.4865
+    },
+    {
+      "Dimensión": "Month",
+      "Subgrupo": "Sep",
+      "Sesiones": 103,
+      "Compras_Reales": 18,
+      "FN": 8,
+      "Recall": 0.5556,
+      "Precision": 0.4545,
+      "F1": 0.5
+    },
+    {
+      "Dimensión": "Month",
+      "Subgrupo": "Aug",
+      "Sesiones": 101,
+      "Compras_Reales": 14,
+      "FN": 4,
+      "Recall": 0.7143,
+      "Precision": 0.6667,
+      "F1": 0.6897
+    },
+    {
+      "Dimensión": "Month",
+      "Subgrupo": "June",
+      "Sesiones": 63,
+      "Compras_Reales": 5,
+      "FN": 2,
+      "Recall": 0.6,
+      "Precision": 0.4286,
+      "F1": 0.5
+    },
+    {
+      "Dimensión": "Month",
+      "Subgrupo": "Feb",
+      "Sesiones": 41,
+      "Compras_Reales": 0,
+      "FN": 0,
+      "Recall": NaN,
+      "Precision": 0.0,
+      "F1": 0.0
+    }
+  ]
+}
