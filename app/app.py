@@ -701,7 +701,7 @@ with tab3:
                     st.metric(
                         "Probabilidad calibrada real (isotónica)",
                         f"{prob_cal*100:.2f} %",
-                        help="Probabilidad calibrada ajustada en X_train (Etapa 8, Brier=0,0704).",
+                        help=f"Probabilidad calibrada ajustada en X_train (Etapa 8, Brier={meta['calibration_audit']['brier_isotonic']:.4f}).",
                     )
 
                 if pred_cls == 1:

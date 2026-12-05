@@ -328,53 +328,53 @@
   },
   "calibration_audit": {
     "brier_balanced": 0.083,
-    "brier_isotonic": 0.0704,
-    "pr_auc_isotonic": 0.7404,
+    "brier_isotonic": 0.0709,
+    "pr_auc_isotonic": 0.7379,
     "mean_real_rate": 0.156,
     "mean_score_balanced": 0.2288,
-    "mean_prob_isotonic": 0.1526,
+    "mean_prob_isotonic": 0.1527,
     "by_bin": [
       {
         "Tramo_Score_RF": "0.00-0.20",
         "Sesiones": 1969,
         "Score_Balanceado_Medio": 0.0481,
         "Conversion_Real": 0.0234,
-        "Prob_Calibrada_Media": 0.0206
+        "Prob_Calibrada_Media": 0.022
       },
       {
         "Tramo_Score_RF": "0.20-0.40",
         "Sesiones": 289,
         "Score_Balanceado_Medio": 0.2833,
         "Conversion_Real": 0.1453,
-        "Prob_Calibrada_Media": 0.1234
+        "Prob_Calibrada_Media": 0.1171
       },
       {
         "Tramo_Score_RF": "0.40-0.50",
         "Sesiones": 89,
         "Score_Balanceado_Medio": 0.4446,
         "Conversion_Real": 0.2135,
-        "Prob_Calibrada_Media": 0.2258
+        "Prob_Calibrada_Media": 0.2233
       },
       {
         "Tramo_Score_RF": "0.50-0.60",
         "Sesiones": 94,
         "Score_Balanceado_Medio": 0.5519,
         "Conversion_Real": 0.3404,
-        "Prob_Calibrada_Media": 0.3061
+        "Prob_Calibrada_Media": 0.2917
       },
       {
         "Tramo_Score_RF": "0.60-0.80",
         "Sesiones": 213,
         "Score_Balanceado_Medio": 0.7074,
         "Conversion_Real": 0.4413,
-        "Prob_Calibrada_Media": 0.4886
+        "Prob_Calibrada_Media": 0.4825
       },
       {
         "Tramo_Score_RF": "0.80-1.00",
         "Sesiones": 281,
         "Score_Balanceado_Medio": 0.8998,
         "Conversion_Real": 0.8007,
-        "Prob_Calibrada_Media": 0.7785
+        "Prob_Calibrada_Media": 0.7869
       }
     ]
   },

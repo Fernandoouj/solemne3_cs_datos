@@ -8,7 +8,7 @@ Proyecto de Ciencia de Datos desarrollado bajo la metodología **CRISP-DM** util
 - **Semilla aleatoria fija (`SEED`):** `11`
 - **Modelo ganador:** `Random Forest (balanced)` + calibración isotónica ajustada solo sobre `X_train`
 - **Desempeño en `X_test` (`n = 2.935`):** `Recall (Compra) = 76,64 %` (meta `≥ 70 %` cumplida), `Precisión = 59,69 %`, `F1 = 0,6711`, `ROC-AUC = 0,9257`, `PR-AUC = 0,7369`
-- **URL Pública (Streamlit Community Cloud):** *(Insertar URL pública tras el despliegue)*
+- **URL Pública (Streamlit Community Cloud):** https://solemne3csdatos.streamlit.app/
 
 ---
 
